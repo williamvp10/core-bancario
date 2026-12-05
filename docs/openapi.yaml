@@ -1,12 +1,12 @@
 ---
 openapi: 3.0.3
 info:
-  title: Flux One API
+  title: Core Bancario · API de servicios
   version: 1.1.0
   description: Contrato API First de servicios privados. Cada servicio implementa
     solo su tag. El BFF Next.js adapta auth a cookies y enruta solicitudes; no es
-    passthrough de tokens al navegador. Core v1 implementado; links de cobro v1.1 especificados
-    y pendientes de implementación según docs/traceability.md. JWT access 15 min y refresh 7 días.
+    passthrough de tokens al navegador. Incluye cuentas, transferencias, reversos,
+    links de cobro y auditoría. JWT access 15 min y refresh 7 días.
   license:
     name: UNLICENSED
 servers:

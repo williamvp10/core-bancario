@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Deterministic, persistent simulated bank rail for Flux One",
+  "description": "Deterministic, persistent simulated bank rail for Core Bancario",
   "engines": {
     "node": ">=24 <25"
   },

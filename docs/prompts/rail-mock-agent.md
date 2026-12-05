@@ -3,7 +3,7 @@
 Copia el siguiente bloque en otra sesión abierta en la carpeta `prueba-pagos-flux-one` del mismo repositorio. Este prompt no inicia un agente por sí solo.
 
 ```text
-Vas a implementar el riel bancario simulado del proyecto Flux One. Otro agente coordina el monorepo, pagos, contratos e infraestructura. Compartimos checkout: tu tarea está aislada por rutas, y no debes tocar sus archivos.
+Vas a implementar el riel bancario simulado del proyecto Core Bancario. Otro agente coordina el monorepo, pagos, contratos e infraestructura. Compartimos checkout: tu tarea está aislada por rutas, y no debes tocar sus archivos.
 
 Antes de editar:
 1. Confirma raíz con git rev-parse --show-toplevel y revisa git status --short.

@@ -3,7 +3,7 @@
 Copia el bloque en la sesión del agente frontend abierta en la raíz Git `prueba-pagos-flux-one`. No inicia un agente automáticamente.
 
 ```text
-Implementa el frontend y BFF de links de cobro QR de Flux One. El coordinador implementa payments, contratos, tipos generados, configuración e integración. Tu propiedad exclusiva es apps/web/** y docs/handoffs/frontend.md.
+Implementa el frontend y BFF de links de cobro QR de Core Bancario. El coordinador implementa payments, contratos, tipos generados, configuración e integración. Tu propiedad exclusiva es apps/web/** y docs/handoffs/frontend.md.
 
 ANTES DE EDITAR
 - Lee AGENTS.md, docs/collaboration.md, docs/frontend.md, LINK-01..08 y UI-06..09 en docs/spec.md.

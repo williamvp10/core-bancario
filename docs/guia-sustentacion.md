@@ -1,10 +1,10 @@
-# Guía para sustentar Flux One
+# Guía para sustentar Core Bancario
 
 Esta guía sirve para explicar el sistema desde el problema hasta el código. La meta no es recitar patrones: es mostrar cómo una decisión protege una regla concreta del producto.
 
 ## Presentación de 60–90 segundos
 
-> Flux One es una demo de transferencias en COP con transferencias internas entre cuentas y externas contra un riel bancario simulado. El repositorio es un monorepo, pero Auth, Payments y Audit corren como servicios NestJS separados y son dueños de sus propios datos. Payments mantiene saldos en centavos, reserva fondos antes de llamar al banco y usa una referencia e idempotencia persistentes para recuperarse de timeouts sin duplicar débitos. Los eventos se escriben junto con la operación en un outbox y luego se entregan por RabbitMQ a Audit. Next.js ofrece el portal y un BFF que protege la sesión con cookies HttpOnly. OpenAPI define los contratos. Docker Compose reúne los servicios y Dokploy publica el portal. Es una prueba técnica: el banco es simulado y todavía hay pruebas de navegador y algunos escenarios de recuperación pendientes.
+> Core Bancario es una demo de transferencias en COP con transferencias internas entre cuentas y externas contra un riel bancario simulado. El repositorio es un monorepo, pero Auth, Payments y Audit corren como servicios NestJS separados y son dueños de sus propios datos. Payments mantiene saldos en centavos, reserva fondos antes de llamar al banco y usa una referencia e idempotencia persistentes para recuperarse de timeouts sin duplicar débitos. Los eventos se escriben junto con la operación en un outbox y luego se entregan por RabbitMQ a Audit. Next.js ofrece el portal y un BFF que protege la sesión con cookies HttpOnly. OpenAPI define los contratos. Docker Compose reúne los servicios y Dokploy publica el portal. Es una prueba técnica: el banco es simulado y todavía hay pruebas de navegador y algunos escenarios de recuperación pendientes.
 
 Si te interrumpen, vuelve a tres ideas: **propiedad de datos por servicio, seguridad financiera en Payments y recuperación idempotente ante resultados bancarios inciertos**.
 

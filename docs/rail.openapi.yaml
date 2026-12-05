@@ -1,10 +1,10 @@
 ---
 openapi: 3.0.3
 info:
-  title: Flux One simulated bank rail
+  title: Core Bancario · Riel bancario simulado
   version: 1.0.0
-  description: Mock construido por el equipo según aclaración del evaluador. Mantiene
-    los tres endpoints de la tabla. GET incluye el último intento de reverso.
+  description: API privada del banco simulado para transferencias, consulta de estado y reversos.
+    GET incluye el último intento de reverso.
   license:
     name: UNLICENSED
 servers:

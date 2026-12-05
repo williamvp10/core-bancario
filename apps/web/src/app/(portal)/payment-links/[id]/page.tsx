@@ -69,7 +69,7 @@ export default function PaymentLinkDetailPage({ params }: { params: Promise<{ id
   };
   const linkUrl = token ? paymentLinkUrl(typeof window === "undefined" ? "" : window.location.origin, token) : "";
   const copyLink = async () => { try { await navigator.clipboard.writeText(linkUrl); toast.success("Link copiado"); } catch { setFailure("No fue posible copiar automáticamente. Selecciona y copia el link manualmente."); } };
-  const downloadQr = () => { if (!qr) return; const anchor = document.createElement("a"); anchor.href = qr; anchor.download = `flux-one-cobro-${id}.png`; anchor.click(); };
+  const downloadQr = () => { if (!qr) return; const anchor = document.createElement("a"); anchor.href = qr; anchor.download = `core-bancario-cobro-${id}.png`; anchor.click(); };
 
   if (linkQuery.isPending) return <div aria-live="polite" className="grid gap-5"><div className="h-8 w-56 animate-pulse rounded bg-muted" /><div className="h-[420px] rounded-2xl bg-muted" /></div>;
   if (linkQuery.isError) return <Card><CardContent className="grid justify-items-center gap-3 p-10 text-center"><p role="alert" className="font-semibold">No pudimos consultar este cobro</p><p className="text-sm text-muted-foreground">El link puede no estar disponible o no pertenecer a tu sesión.</p><Button variant="outline" onClick={() => void linkQuery.refetch()}>Reintentar lectura</Button><Link className="text-sm font-semibold text-primary underline" href="/payment-links">Volver a cobros</Link></CardContent></Card>;

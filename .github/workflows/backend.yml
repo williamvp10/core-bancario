@@ -1,4 +1,4 @@
-name: Flux One full stack
+name: Core Bancario
 on: [push, pull_request]
 jobs:
   verify:

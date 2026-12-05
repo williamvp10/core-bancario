@@ -10,7 +10,7 @@ Estado: aprobada para implementación; evidencia pendiente. Fuente: PDF de la pr
 - Una solicitud aceptada localmente no significa que el banco haya aceptado. UNKNOWN expresa incertidumbre, no fallo terminal.
 - Reverso total, iniciado por propietario del origen, con máximo un reverso activo o exitoso por transferencia.
 - Transferencias visibles a propietario del origen y destinatario interno. Auditoría usa el mismo permiso; solo origen puede reversar.
-- Link de cobro: solicitud interna de un solo uso, monto fijo COP y vigencia exacta de 24 horas. El creador elige una cuenta receptora propia; cualquier usuario Flux One autenticado que posea el QR puede consultar el resumen mínimo y pagar desde una cuenta propia mientras esté activo.
+- Link de cobro: solicitud interna de un solo uso, monto fijo COP y vigencia exacta de 24 horas. El creador elige una cuenta receptora propia; cualquier usuario autenticado de Core Bancario que posea el QR puede consultar el resumen mínimo y pagar desde una cuenta propia mientras esté activo.
 - Antes del pago, posesión del QR más sesión válida define al posible pagador. Después del pago, solo creador y pagador efectivo pueden consultar link o transferencia; el token deja de resolver para terceros.
 
 ## Semántica transversal
@@ -193,7 +193,7 @@ Estado: aprobada para implementación; evidencia pendiente. Fuente: PDF de la pr
 #### LINK-02 — Invitación firmada y divulgación mínima
 
 - **Given:** link ACTIVE y token `pl1.<linkId>.<firma>` emitido al creador.
-- **When:** un usuario Flux One autenticado resuelve el token.
+- **When:** un usuario autenticado de Core Bancario resuelve el token.
 - **Then:** ve exclusivamente linkId, monto, COP, código/etiqueta receptora y vencimiento; nunca creador, email, saldos, historial ni IDs internos de cuenta.
 - **And:** token ausente, alterado, malformado o perteneciente a un link no activo responde 404 indistinguible; una petición sin sesión responde 401.
 

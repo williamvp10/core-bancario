@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:fluxone:audit-event:1",
-  "title": "Flux One audit event v1",
+  "title": "Core Bancario · Evento de auditoría v1",
   "type": "object",
   "additionalProperties": false,
   "required": [

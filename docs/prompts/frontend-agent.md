@@ -3,7 +3,7 @@
 Copia el bloque en otra sesión abierta en la raíz Git de prueba-pagos-flux-one. No inicia un agente automáticamente.
 
 ```text
-Implementa el frontend y BFF de Flux One. Hay otros dos frentes paralelos: el coordinador implementa backend/infraestructura y otro agente implementa el riel. Tu propiedad exclusiva es apps/web/** y docs/handoffs/frontend.md.
+Implementa el frontend y BFF de Core Bancario. Hay otros dos frentes paralelos: el coordinador implementa backend/infraestructura y otro agente implementa el riel. Tu propiedad exclusiva es apps/web/** y docs/handoffs/frontend.md.
 
 Antes de editar lee AGENTS.md, docs/collaboration.md, docs/frontend.md y los criterios UI-01..05/AUTH relevantes en docs/spec.md. Consulta ./tools/graphify query "Frontend y sesión browser" --budget 1200 sin reconstruir el grafo. Contratos fuente: docs/browser.openapi.yaml (browser/BFF) y docs/openapi.yaml (servicios privados). No cambies contratos centrales.
 

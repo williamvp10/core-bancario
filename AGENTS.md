@@ -1,4 +1,4 @@
-# Flux One — instrucciones para agentes
+# Core Bancario — instrucciones para agentes
 
 ## 1. Ubicación, objetivo y estado real
 

@@ -1,12 +1,12 @@
 ---
 openapi: 3.0.3
 info:
-  title: Flux One browser BFF API
+  title: Core Bancario · API del portal
   version: 1.1.0
   description: Contrato browser → Next.js BFF. Cookies HttpOnly; no tokens en responses.
     Derivado del contrato de servicios, con adaptación auth y servidores del mismo
-    origen. Toda mutación valida Origin contra APP_ORIGIN. Core v1 implementado;
-    links de cobro v1.1 especificados y pendientes de implementación.
+    origen. Toda mutación valida Origin contra APP_ORIGIN. Incluye consultas de cuentas,
+    transferencias, reversos y links de cobro.
   license:
     name: UNLICENSED
 servers:

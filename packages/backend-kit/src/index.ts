@@ -106,7 +106,7 @@ export const apiContract = () =>
   ) as OpenAPIObject;
 export function serviceDocument(tag: string): OpenAPIObject {
   const doc = structuredClone(apiContract());
-  doc.info.title = `Flux One ${tag}`;
+  doc.info.title = `Core Bancario · ${tag}`;
   doc.servers = [{ url: "/api/v1" }];
   doc.paths = Object.fromEntries(
     Object.entries(doc.paths)

@@ -57,3 +57,7 @@ El usuario decidió incorporar links de cobro en payments y delegar la implement
 El agente convirtió esas decisiones en LINK-01..08 y UI-06..09, contratos OpenAPI privado/browser, modelo DBML, arquitectura, trazabilidad y prompt aislado para frontend. Se eligió token versionado HMAC derivable y no persistido, transportado en fragmento URL y memoria del browser, para que snapshots idempotentes y base de datos no almacenen el secreto compartible.
 
 En la fase actual, a petición del usuario, se implementó Payments: migración aditiva, firma HMAC, aplicación transaccional/controladores, aislamiento posterior al pago, eventos con `paymentLinkId` y configuración del secreto. Se conservaron intactos los cambios frontend concurrentes y el whitespace preexistente en `payments.ts`. `pnpm test` pasó con 15 unitarias y 15 pruebas de integración/configuración; LINK-01..08 quedaron evidenciados en `traceability.md`. No se afirma verificación visual de UI ni rollback inyectado específico para un fallo link después de ledger.
+
+## Identidad Core Bancario
+
+El usuario pidió presentar el proyecto en su portafolio con el nombre Core Bancario. Se creó un símbolo bancario para el favicon y las cabeceras del portal. Se actualizaron los textos visibles, Swagger, los títulos de los contratos y el README. El despliegue reutiliza el dominio y los volúmenes existentes.

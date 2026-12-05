@@ -100,3 +100,9 @@ El Compose de producción se desplegó en Dokploy desde `6a71e46` en [central-ba
 - Auditoría del flujo muestra `transfer.created` y `transfer.completed`. La página de transferencia completada se abrió desde el flujo del pago.
 - Privacidad negativa: C (`demo.c`), no participante, al consultar directamente el ID del link recibe HTTP 404 sin contenido del cobro. Observación UX pendiente: la vista de detalle deja `<main>` vacío ante este error, pese a que el componente contempla una tarjeta de error.
 - `pnpm test:all`: aprobado (15 Payments unitarias, 15 integración/configuración backend, 8 rail-mock, 9 web, typecheck y build de producción). Esto cubre tests y compilación; el recorrido browser anterior es evidencia manual adicional.
+
+## Verificación de Core Bancario (2026-12-05)
+
+- `pnpm contracts` regeneró los tipos OpenAPI de forma idéntica.
+- `pnpm test` aprobó 15 unitarias de Payments y 15 de integración y configuración con PostgreSQL y RabbitMQ en un proyecto Compose aislado.
+- `pnpm --filter @fluxone/rail-mock test` aprobó 8 pruebas. El portal aprobó typecheck y 9 pruebas.
